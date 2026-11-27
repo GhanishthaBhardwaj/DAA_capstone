@@ -1,0 +1,17 @@
+algorithm,input_size,capacity,average_runtime_seconds
+Merge Sort,100,N/A,0.00027276
+Merge Sort,500,N/A,0.00173366
+Merge Sort,1000,N/A,0.01400384
+Merge Sort,2000,N/A,0.01246118
+Knapsack DP,50,100,0.00077868
+Knapsack DP,100,200,0.00582494
+Knapsack DP,200,500,0.02961054
+Knapsack DP,500,1000,0.09545010
+Dijkstra,100,N/A,0.00015788
+Dijkstra,500,N/A,0.00115920
+Dijkstra,1000,N/A,0.00297492
+Dijkstra,2000,N/A,0.00674146
+Nearest Neighbor,10,N/A,0.00041048
+Nearest Neighbor,50,N/A,0.01224352
+Nearest Neighbor,100,N/A,0.04373914
+Nearest Neighbor,200,N/A,0.12663282
